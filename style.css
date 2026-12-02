@@ -98,7 +98,14 @@ a { color: var(--rust); }
 
 .card:hover { background: var(--plank); }
 .card strong { display: block; color: var(--bark); font-size: 1.1rem; }
-
+.rainbow {
+  background: linear-gradient(90deg,
+    #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
 footer {
   border-top: 2px solid var(--plank);
   padding: 1.5rem 0;
