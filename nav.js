@@ -14,7 +14,7 @@ const here = slug(location.pathname);
 
 document.getElementById("site-header").innerHTML = `
   <div class="wrap">
-    <a class="brand" href="index.html">Tolkien Farm</a>
+    <a class="brand" href="index.html">tolkien.farm</a>
     <nav><ul>
       ${PAGES.map(([href, label]) =>
         `<li><a href="${href}"${slug(href) === here ? ' aria-current="page"' : ""}>${label}</a></li>`
