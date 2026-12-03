@@ -5,7 +5,7 @@ const PAGES = [
   ["stay.html", "Stay with us"],
   ["contact.html", "Get in touch"],
   ["employment.html", "Employment"],
-  // ["algae.html", "Our algae"],
+  ["algaculture.html", "What is algaculture?"],
 ];
 
 // Cloudflare serves /products.html as /products, so normalize before comparing
