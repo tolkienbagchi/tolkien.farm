@@ -113,3 +113,12 @@ footer {
   color: #6b5a45;
   text-align: center;
 }
+.job {
+  background: #fff;
+  border: 2px solid var(--bark);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.job h3 { margin: 0 0 0.25rem; color: var(--bark); }
+.job h4 { margin: 1rem 0 0.25rem; }
+.job-meta { margin: 0 0 0.75rem; font-size: 0.95rem; color: #6b5a45; }
