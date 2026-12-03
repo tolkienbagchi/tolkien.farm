@@ -122,3 +122,11 @@ footer {
 .job h3 { margin: 0 0 0.25rem; color: var(--bark); }
 .job h4 { margin: 1rem 0 0.25rem; }
 .job-meta { margin: 0 0 0.75rem; font-size: 0.95rem; color: #6b5a45; }
+.product-img {
+  display: block;
+  width: 100%;
+  max-height: 22rem;
+  object-fit: cover;
+  border: 2px solid var(--bark);
+  margin: 0.5rem 0 1rem;
+}
